@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Video Call App</title>
+    <style>
+        video { width: 300px; background: #222; border-radius: 10px; }
+        .container { text-align: center; padding: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Իմ Զանգերը</h1>
+        <video id="localVideo" autoplay muted></video>
+        <video id="remoteVideo" autoplay></video>
+        <br>
+        <p>Իմ ID: <span id="myId">...</span></p>
+        <input type="text" id="otherId" placeholder="Ընկերոջ ID-ն">
+        <button id="callBtn">Զանգել</button>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
